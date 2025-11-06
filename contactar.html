@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <header><h1>Mezquita-Córdoba catedral</h1></header> 
+    <nav><img src="cabezera.jpg.jpg" width="300">
+     <hr><a href="index.html">Inicio</a>
+    <a href="enlaces.html">Enlaces externos</a>
+    <a href="historia.html">Historia</a>
+    <a href="contactar.html">Contacta con nosotros</a></nav>
+<form name="inicioSesion" 
+      action="http://miweb.es/gestionaSesión.php"
+      method="GET">
+      Nombre: <input type="text" name="inputNombre"><br>
+      Apellidos: <input type="text" name="inputApellidos"><br>
+      Email: <input type="password" name="inputPassword"><br>
+      Hombre <input type="radio" name="radioSeleccion"><br>
+      Mujer <input type="radio" name="radioSeleccion"><br>
+       Ingresa tu mensaje:<br>
+      <textarea name="textareaComentarios" id="idTextareaComentarios" cols="30" rows="10"></textarea><br>
+       Deseo recivir publicidad futura en mi direccion de email <input type="checkbox" name="checkboxVerificacion"><br>
+       Procedencia:
+      <select name="selectColor" id="idSelectColor">
+        <optgroup label="Europa">
+        <option value="rojo">España</option>
+        <option value="verde">Reino unido</option>
+        <option value="azul">Francia</option>
+        </optgroup>
+        <optgroup label="Resto del mundo">
+        <option value="naranja">Asia</option>
+        <option value="rosa">America</option>
+        <option value="rosa">Africa</option>
+        <option value="rosa">Oceania</option>
+        </optgroup>
+      </select>
+      <input type="submit" name="submitFormulario" value="Enviar">
+      <input type="reset" name="delete" value="Borar datos">
+      <footer>
+    <p>Realizada en el 3/11/25 por Hugo Pellicer Checa</p>
+</footer>
+</body>
+</html>
